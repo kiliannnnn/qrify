@@ -1,0 +1,4 @@
+[install]
+# Supply-chain cooldown: ignore package versions published less than 3 days ago.
+# Override once with: bun add <pkg> --minimum-release-age 0
+minimumReleaseAge = 259200 # seconds
