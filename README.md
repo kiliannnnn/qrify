@@ -9,7 +9,7 @@ A small, dependency-free QR code generator for the web.
 - **Verified against a decoder** — the test suite decodes what it generates with ZXing, across all 40 versions and all four error correction levels.
 
 ```bash
-npm install @kiliannnnn/qrify
+bun install @kiliannnnn/qrify
 ```
 
 ## Build-time rendering (recommended)
@@ -192,12 +192,12 @@ What changed in 2.0:
 ## Development
 
 ```bash
-npm install
+bun install
 npm test           # everything
-npm run test:core  # encoder and renderers, no DOM needed
-npm run test:dom   # custom element, under jsdom
-npm run typecheck  # validates the published .d.ts files
-npm run check      # typecheck + tests
+bun run test:core  # encoder and renderers, no DOM needed
+bun run test:dom   # custom element, under jsdom
+bun run typecheck  # validates the published .d.ts files
+bun run check      # typecheck + tests
 ```
 
 Node 20 or newer. The element tests additionally need Node 22.22+, because
