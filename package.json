@@ -1,6 +1,7 @@
 {
   "name": "@kiliannnnn/qrify",
   "version": "2.1.0",
+  "packageManager": "bun@1.4.4",
   "description": "QR code generator for the web: a zero-dependency UTF-8 encoder, an SSR-friendly SVG renderer, and a <qr-code> custom element.",
   "type": "module",
   "main": "index.js",
@@ -33,9 +34,9 @@
   "scripts": {
     "test:core": "node --test test/*.test.js",
     "test:dom": "node --test test/dom/*.test.js",
-    "test": "npm run test:core && npm run test:dom",
+    "test": "bun run test:core && bun run test:dom",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "check": "npm run typecheck && npm test"
+    "check": "bun run typecheck && npm test"
   },
   "repository": {
     "type": "git",
