@@ -35,7 +35,7 @@
     "test:core": "node --test test/*.test.js",
     "test:dom": "node --test test/dom/*.test.js",
     "test": "bun run test:core && bun run test:dom",
-    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "typecheck": "bun run --bun tsc --noEmit -p tsconfig.json",
     "check": "bun run typecheck && npm test"
   },
   "repository": {
