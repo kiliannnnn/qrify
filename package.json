@@ -34,6 +34,7 @@
   "scripts": {
     "test:core": "bun test ./test/*.test.js",
     "test:dom": "bun test ./test/dom",
+    "test:node": "node test/node-smoke.mjs",
     "test": "bun run test:core && bun run test:dom",
     "typecheck": "bun run --bun tsc --noEmit -p tsconfig.json",
     "check": "bun run typecheck && bun run test"
