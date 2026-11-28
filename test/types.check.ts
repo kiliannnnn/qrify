@@ -1,6 +1,6 @@
 /**
  * Compile-only check that the published type declarations match how the
- * library is actually meant to be used. Run with `npm run typecheck`.
+ * library is actually meant to be used. Run with `bun run typecheck`.
  * Nothing here executes.
  */
 import { encode, toSVG, toCanvas, maxBytes, maxLength, detectMode, isFinder, ECC_LEVELS, MODES, ALPHANUMERIC_CHARS } from '../core.js';
