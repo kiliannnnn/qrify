@@ -32,11 +32,11 @@
     "node": ">=20"
   },
   "scripts": {
-    "test:core": "node --test test/*.test.js",
-    "test:dom": "node --test test/dom/*.test.js",
+    "test:core": "bun test ./test/*.test.js",
+    "test:dom": "bun test ./test/dom",
     "test": "bun run test:core && bun run test:dom",
     "typecheck": "bun run --bun tsc --noEmit -p tsconfig.json",
-    "check": "bun run typecheck && npm test"
+    "check": "bun run typecheck && bun run test"
   },
   "repository": {
     "type": "git",
