@@ -1,7 +1,7 @@
 /**
  * Generate a static page showing every render option, as inline SVG.
  *
- *   node examples/preview.mjs && open examples/preview.html
+ *   bun examples/preview.mjs && open examples/preview.html
  *
  * The output page contains no JavaScript at all — which is the point of
  * rendering at build time.
