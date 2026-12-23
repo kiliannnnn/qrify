@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "tags": [
+    "qr-code",
+    "typescript",
+    "library"
+  ],
+  "notes": "Dependency-free QR-code generator for the web with build-time SVG output and a custom element.",
+  "links": [],
+  "status": {
+    "pool": "next",
+    "updated": "2026-12-23",
+    "commit": "a0e2664ba0055edf4ffcc99a07515e68215016c4",
+    "targets": [
+      {
+        "kind": "library",
+        "stage": "building",
+        "next": "Continue the QR code library."
+      }
+    ]
+  }
+}
