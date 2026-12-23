@@ -8,13 +8,13 @@
   "notes": "Dependency-free QR-code generator for the web with build-time SVG output and a custom element.",
   "links": [],
   "status": {
-    "pool": "next",
+    "pool": "parked",
     "updated": "2026-12-23",
-    "commit": "a0e2664ba0055edf4ffcc99a07515e68215016c4",
+    "commit": "a30716f4efc24465c3c95375d37aa33866c23d13",
     "targets": [
       {
         "kind": "library",
-        "stage": "building",
+        "stage": "shipped",
         "next": "Continue the QR code library."
       }
     ]
